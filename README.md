@@ -11,6 +11,7 @@ Live: https://4330cfheliochrome.github.io/pixel-art-converter/
 - Download a sharp, upscaled PNG.
 - Conversion runs in a background worker, so the page stays responsive.
 - Images never leave your device.
+- Pixel-art favicon (`site/favicon.svg`).
 
 ## How it works
 1. The image is capped at 1024 px on the long side.
