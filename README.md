@@ -11,7 +11,7 @@ Live: https://4330cfheliochrome.github.io/pixel-art-converter/
 - Download a sharp, upscaled PNG.
 - Conversion runs in a background worker, so the page stays responsive.
 - Images never leave your device.
-- Pixel-art favicon (`site/favicon.svg`).
+- Monochrome pixel-art favicon (`site/favicon.svg`), matches the Ship Studio theme.
 - Dark theme shared with [Starblast Ship Studio](https://github.com/4330cfHelioChrome/starblast-ship-studio): square panels, thin borders, IBM Plex Sans (served from `site/vendor/fonts/`, SIL OFL).
 
 ## How it works
