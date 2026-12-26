@@ -9,8 +9,10 @@
 </head>
 <body>
   <main>
-    <h1>Pixel Art Converter</h1>
-    <p class="note">Your image stays in this browser. Nothing is uploaded.</p>
+    <header class="mast">
+      <h1><img class="logo" src="favicon.svg" alt="">Pixel Art Converter</h1>
+      <p class="dim">Your image stays in this browser. Nothing is uploaded.</p>
+    </header>
     <label id="drop">
       <input id="file" type="file" accept="image/*">
       <span>Drop an image here or click to choose one</span>
@@ -28,7 +30,7 @@
           <option value="gameboy">Game Boy</option>
           <option value="nes">NES-like</option>
         </select></label>
-      <button id="download" type="button" disabled>Download PNG</button>
+      <button id="download" class="primary" type="button" disabled>Download PNG</button>
     </div>
     <div id="panes" hidden>
       <figure><canvas id="original"></canvas><figcaption>Original</figcaption></figure>
