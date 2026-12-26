@@ -12,6 +12,7 @@ Live: https://4330cfheliochrome.github.io/pixel-art-converter/
 - Conversion runs in a background worker, so the page stays responsive.
 - Images never leave your device.
 - Pixel-art favicon (`site/favicon.svg`).
+- Dark theme shared with [Starblast Ship Studio](https://github.com/4330cfHelioChrome/starblast-ship-studio): square panels, thin borders, IBM Plex Sans (served from `site/vendor/fonts/`, SIL OFL).
 
 ## How it works
 1. The image is capped at 1024 px on the long side.
